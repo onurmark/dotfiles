@@ -91,7 +91,8 @@ vim.lsp.config('lua_ls', {
 vim.lsp.config('clangd', {
   cmd = {
     "clangd",
-    "-header-insertion=never"
+    "-header-insertion=never",
+    '--query-driver=/usr/bin/gcc*,/opt/**/bin/*-gcc*,/opt/**/bin/*-g++*',
   },
 })
 
